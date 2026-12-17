@@ -148,6 +148,7 @@ Une question posée → une réponse rapide **et** un rapport de l'énergie et d
 
 #### 🧠 Plateforme d'analyse de marché & Go-To-Market IA (Talan)
 - Moteur **RAG + multi-agents** (Python, LangChain, FastAPI) et dashboard **Next.js / TypeScript**
+- ▶ video demo https://www.youtube.com/watch?v=jsVGQ3glIpE
 
 #### 📂 Autres dépôts
 [investors_analyzer](https://github.com/samarjelassi58/investors_analyzer) · [geo_location](https://github.com/samarjelassi58/geo_location) · [beautystore_data_scrapping](https://github.com/samarjelassi58/beautystore_data_scrapping) · [Chic-Tounsi](https://github.com/samarjelassi58/Chic-Tounsi)
